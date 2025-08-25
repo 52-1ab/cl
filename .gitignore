@@ -1,0 +1,13 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.h
+*.dylib
+
+*.test
+
+*.out
+coverage.*
+*.coverprofile
+profile.cov
