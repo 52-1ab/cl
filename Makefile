@@ -7,5 +7,8 @@ test:
 so:
 	GOOS=linux GOARCH=amd64 go build -v -buildmode=c-shared -o ./dist/libcommonlibrary.so cmd/capi.go
 
+wasm:
+	GOOS=js GOARCH=wasm go build -o ./dist/commonlibrary.wasm ./cmd/wasm/wasm.go
+
 clean:
 	rm -rf ./dist

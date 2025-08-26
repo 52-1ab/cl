@@ -1,11 +1,11 @@
 import { readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import './wasm_exec.js'; // This adds global.Go
+import './wasm_exec.js';
 
 // Load the WebAssembly wasm file
 const CURRENT_DIR = dirname(fileURLToPath(import.meta.url));
-const wasmBuffer = await readFile(resolve(CURRENT_DIR, './commonlibrary.wasm'));
+const wasmBuffer = await readFile(resolve(CURRENT_DIR, '../../dist/commonlibrary.wasm'));
 
 // Set up the WebAssembly module instance
 const go = new global.Go();
