@@ -11,3 +11,5 @@
 coverage.*
 *.coverprofile
 profile.cov
+
+*.wasm
