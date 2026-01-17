@@ -11,6 +11,12 @@ The library is **stateless**, so developers need to manage the data returned by 
 
 ---
 
+## Real example
+
+1. Generic Library for UPI Integeration - [UPI.js](https://github.com/rithvikvibhu/upi.js)
+
+---
+
 ## Build Instructions
 
 ### Clone Repository
